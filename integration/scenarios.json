@@ -1,0 +1,14 @@
+{
+  "geometry": {"scale": 1, "device": "cpu"},
+  "scenarios": [
+    {
+      "name": "combined",
+      "active": {"lut": true, "pixel": true, "pupil": true},
+      "model": {
+        "lut_init_scale": 5.654866776461628,
+        "crosstalk_init_sigma": [0.2, 0.2],
+        "pupil_init_coeffs": {"coma": 2.0, "astigmatism": 2.0}
+      }
+    }
+  ]
+}

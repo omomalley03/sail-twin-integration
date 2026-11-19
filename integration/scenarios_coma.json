@@ -1,0 +1,9 @@
+{
+  "geometry": {"scale": 1, "device": "cpu"},
+  "scenarios": [
+    {"name": "coma1", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"coma": 1}}},
+    {"name": "coma2", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"coma": 2}}},
+    {"name": "coma5", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"coma": 5}}},
+    {"name": "coma10", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"coma": 10}}}
+  ]
+}

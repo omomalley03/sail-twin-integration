@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+sail-env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration
+.DS_Store
+.vscode/
+.env
+.env.*
+!.env.example
+scenarios.local*.json
+
+# Data and generated runs
+/output/
+/runs/
+/integration/results/
+/holo-twin/data/
+/sail-far-field/demo_output/
+/sail-far-field/output/*
+!/sail-far-field/output/my-image2/
+/sail-far-field/output/my-image2/*
+!/sail-far-field/output/my-image2/target.png

@@ -1,0 +1,9 @@
+{
+  "geometry": {"scale": 1, "device": "cpu"},
+  "scenarios": [
+    {"name": "lut_pi_over_4", "active": {"lut": true}, "model": {"lut_init_scale": 0.785}},
+    {"name": "lut_pi_over_2",   "active": {"lut": true}, "model": {"lut_init_scale": 1.571}},
+    {"name": "lut_3pi_over_4", "active": {"lut": true}, "model": {"lut_init_scale": 2.356}},
+    {"name": "lut_pi", "active": {"lut": true}, "model": {"lut_init_scale": 3.1415}}
+  ]
+}

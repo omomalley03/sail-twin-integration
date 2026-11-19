@@ -1,0 +1,9 @@
+{
+  "geometry": {"scale": 1, "device": "cpu"},
+  "scenarios": [
+    {"name": "crosstalk0p1", "active": {"pixel": true}, "model": {"crosstalk_init_sigma": [0.1, 0.1]}},
+    {"name": "crosstalk0p2", "active": {"pixel": true}, "model": {"crosstalk_init_sigma": [0.2, 0.2]}},
+    {"name": "crosstalk0p3", "active": {"pixel": true}, "model": {"crosstalk_init_sigma": [0.3, 0.3]}},
+    {"name": "crosstalk0p5", "active": {"pixel": true}, "model": {"crosstalk_init_sigma": [0.5, 0.5]}}
+  ]
+}

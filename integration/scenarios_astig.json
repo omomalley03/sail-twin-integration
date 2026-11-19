@@ -1,0 +1,9 @@
+{
+  "geometry": {"scale": 1, "device": "cpu"},
+  "scenarios": [
+    {"name": "astig1", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"astigmatism": 1}}},
+    {"name": "astig2", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"astigmatism": 2}}},
+    {"name": "astig5", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"astigmatism": 5}}},
+    {"name": "astig10", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"astigmatism": 10}}}
+  ]
+}

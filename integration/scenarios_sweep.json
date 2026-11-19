@@ -1,0 +1,10 @@
+{
+  "geometry": {"scale": 1, "device": "cpu"},
+  "scenarios": [
+    {"name": "lut_1p8pi", "active": {"lut": true}, "model": {"lut_init_scale": 5.654866776461628}},
+    {"name": "lut_2p2pi", "active": {"lut": true}, "model": {"lut_init_scale": 6.911503837897546}},
+    {"name": "pixel_sigma_0p2", "active": {"pixel": true}, "model": {"crosstalk_init_sigma": [0.2, 0.2]}},
+    {"name": "pixel_sigma_0p5", "active": {"pixel": true}, "model": {"crosstalk_init_sigma": [0.5, 0.5]}},
+    {"name": "pupil_coma_2rad", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"coma": 2.0}}}
+  ]
+}

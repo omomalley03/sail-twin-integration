@@ -1,0 +1,27 @@
+{
+  "target": "sail-far-field/output/my-image2/target.png",
+  "size": 256,
+  "steps": 1000,
+  "seeds": [0, 1, 2, 3, 4],
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "threads": 4,
+  "geometry": {
+    "scale": 1, "fov": 1, "square_far_field": false, "device": "cpu",
+    "slm_pixel_pitch": 8.0, "electrode_width": 7.8,
+    "wavelength": 632.8, "focal_length": 100.0
+  },
+  "halo": {"d_model": 256, "nhead": 16, "num_layers": 4, "dim_feedforward": 1024, "dropout": 0.0},
+  "imperfect": {
+    "name": "combined",
+    "active": {"lut": true, "pixel": true, "pupil": true},
+    "model": {
+      "pupil_num_tiles": 4,
+      "crosstalk_use_residual": false,
+      "crosstalk_fast_approx": false,
+      "lut_init_scale": 5.654866776461628,
+      "crosstalk_init_sigma": [0.2, 0.2],
+      "pupil_init_coeffs": {"coma": 2.0, "astigmatism": 2.0}
+    }
+  }
+}
