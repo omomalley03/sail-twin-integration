@@ -1,9 +1,0 @@
-{
-  "geometry": {"scale": 1, "device": "cpu"},
-  "scenarios": [
-    {"name": "field_curv1", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"field_curvature": 1}}},
-    {"name": "field_curv2", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"field_curvature": 2}}},
-    {"name": "field_curv5", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"field_curvature": 5}}},
-    {"name": "field_curv10", "active": {"pupil": true}, "model": {"pupil_init_coeffs": {"field_curvature": 10}}}
-  ]
-}
