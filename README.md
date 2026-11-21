@@ -11,4 +11,4 @@ python train.py --output runs/first
 
 Specify another prepared 256×256 image with `--target`, control the common initialization with `--seed`, or change the 1,000 updates per arm with `--steps`. Use a fresh output directory. Each arm writes its normalized SLM drive and raw imperfect-system replay into an NPZ file and a target-mean-matched grayscale preview into a PNG. The metrics JSON records full-field and outside-centre MSE and central-light fraction.
 
-The experiment used the HALO implementation from SAIL and the optical model from holo-twin. Each source directory contains its original MIT license. The examples directory contains the prepared test image and the frozen ideal and imperfect model checkpoints from Experiment 01.
+The experiment used the HALO implementation from SAIL and the optical model from holo-twin.
