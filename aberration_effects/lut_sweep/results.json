@@ -1,0 +1,120 @@
+{
+  "input": "/Users/omomalley03/Documents/Holograms/sail-far-field/output/my-image2/phase_radians.npy",
+  "encoding": "remainder(phase, 2pi) / 2pi",
+  "levels": null,
+  "geometry": {
+    "slm_pixels": [
+      256,
+      256
+    ],
+    "scale": 1,
+    "fov": 1.0,
+    "square_far_field": false,
+    "slm_pixel_pitch": 8.0,
+    "electrode_width": 7.8,
+    "wavelength": 632.8,
+    "focal_length": 100.0,
+    "lens_diameter": 1.0,
+    "camera_shape": [
+      128,
+      128
+    ],
+    "camera_pixel_pitch": 3.45,
+    "camera_saturation_electrons": 10000.0,
+    "camera_quantum_efficiency": 0.55,
+    "camera_exposure_time": 1.0,
+    "camera_affine_supersample": 2,
+    "affine_rotation_range": 0.08726646259971647,
+    "affine_scale_range": 0.05,
+    "affine_shift_range": 35.0,
+    "device": "cpu",
+    "MM_PER_INCH": 25.4,
+    "P": 256,
+    "Q": 256,
+    "M": 256,
+    "N": 256,
+    "Pf": 256,
+    "Qf": 256,
+    "Mf": 256,
+    "Nf": 256
+  },
+  "scenarios": [
+    {
+      "name": "reference"
+    },
+    {
+      "name": "lut_pi_over_4",
+      "active": {
+        "lut": true
+      },
+      "model": {
+        "lut_init_scale": 0.785
+      }
+    },
+    {
+      "name": "lut_pi_over_2",
+      "active": {
+        "lut": true
+      },
+      "model": {
+        "lut_init_scale": 1.571
+      }
+    },
+    {
+      "name": "lut_3pi_over_4",
+      "active": {
+        "lut": true
+      },
+      "model": {
+        "lut_init_scale": 2.356
+      }
+    },
+    {
+      "name": "lut_pi",
+      "active": {
+        "lut": true
+      },
+      "model": {
+        "lut_init_scale": 3.1415
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "name": "reference",
+      "mean_normalized_mse_vs_reference": 0.0,
+      "sampled_intensity_sum": 45090.2421875,
+      "intensity_sum_ratio_vs_reference": 1.0,
+      "camera_active": false
+    },
+    {
+      "name": "lut_pi_over_4",
+      "mean_normalized_mse_vs_reference": 61212.2421875,
+      "sampled_intensity_sum": 64390.12109375,
+      "intensity_sum_ratio_vs_reference": 1.428027868270874,
+      "camera_active": false
+    },
+    {
+      "name": "lut_pi_over_2",
+      "mean_normalized_mse_vs_reference": 49221.765625,
+      "sampled_intensity_sum": 61253.1875,
+      "intensity_sum_ratio_vs_reference": 1.3584576845169067,
+      "camera_active": false
+    },
+    {
+      "name": "lut_3pi_over_4",
+      "mean_normalized_mse_vs_reference": 32731.828125,
+      "sampled_intensity_sum": 56943.6171875,
+      "intensity_sum_ratio_vs_reference": 1.2628811597824097,
+      "camera_active": false
+    },
+    {
+      "name": "lut_pi",
+      "mean_normalized_mse_vs_reference": 16672.5,
+      "sampled_intensity_sum": 52488.43359375,
+      "intensity_sum_ratio_vs_reference": 1.164075255393982,
+      "camera_active": false
+    }
+  ],
+  "torch_version": "2.10.0"
+}
