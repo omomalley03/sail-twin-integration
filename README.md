@@ -10,11 +10,11 @@ To address this problem, Holo-Twin fits a digital twin of the physical setup, so
 
 This repo focuses on point (3) -- by fitting a digital twin to a ground-truth optical system and using that fitted digital twin as the propagation model in SAIL.
 
-This repo implements both SAIL ([`train_eval_experiment.ipynb`](train_eval_experiment.ipynb)) and Holo-Twin ([`holo_twin_parameter_recovery.ipynb`](holo_twin_parameter_recovery.ipynb)), and combines the two to create holograms using the fitted digital twin (DT) as the propagation model in the CGH algorithm (calibrate_[`train_eval_experiment.ipynb`](train_eval_experiment.ipynb)).
+This repo implements both SAIL ([`train_eval_experiment.ipynb`](train_eval_experiment.ipynb)) and Holo-Twin ([`holo_twin_parameter_recovery.ipynb`](holo_twin_parameter_recovery.ipynb)), and combines the two to create holograms using the fitted digital twin (DT) as the propagation model in the CGH algorithm ([`calibrate_train_eval_experiment.ipynb`](calibrate_train_eval_experiment.ipynb)).
 
 **This repo is simulation-only at the moment** -- the ground-truth system that the DT is fit to is not a physical system that is characterized using actual SLM drives and camera-captured images, but rather simulated SLM drives that are propagated through a `HoloSystem` class with frozen weights. The parameters of the ground-truth `HoloSystem` class are regressed using the Holo-Twin model.
 
-**To use,** pick a `.png` image from the [`targets/`](targets/) folder and follow the notes + code in the jupyer notebook calibrate_[`train_eval_experiment.ipynb`](train_eval_experiment.ipynb).
+**To use,** pick a `.png` image from the [`targets/`](targets/) folder and follow the notes + code in the jupyer notebook [`calibrate_train_eval_experiment.ipynb`](calibrate_train_eval_experiment.ipynb).
 
 In this repo, set the ground-truth system parameters and optics geometry (SLM specs, focal length, wavelength, etc.). Pick how many random SLM screens you want to use for characterizing the system.
 
@@ -24,7 +24,7 @@ Any holograms generated (e.g., the ideal fft hologram and the fitted twin hologr
 
 ## RESULTS:
 
-With the current settings in calibrate_[`train_eval_experiment.ipynb`](train_eval_experiment.ipynb) (780px resolution), training on the learned twin achives lower MSE, higher SSIM and PSNR, and lower percentage of total replay intensity that falls within the central ZOD disk (radius set to 2% the width of the replay field).
+With the current settings in [`calibrate_train_eval_experiment.ipynb`](calibrate_train_eval_experiment.ipynb) (780px resolution), training on the learned twin achives lower MSE, higher SSIM and PSNR, and lower percentage of total replay intensity that falls within the central ZOD disk (radius set to 2% the width of the replay field). This runs in about 3-5 minutes on my CPU.
 
 The `masked_mse` loss combines MSE outside the center disk with a central light penalty. When using masked MSE as the hologram loss (the first two rows of the table below), using the calibrated twin achieves better results than using the FFT, but using regular MSE as the loss (and SSIM, but not shown here), the ideal FFT propagation performs better than when using the learned twin. However, using `loss=masked_mse` and training with the learned twin performs better than using `loss=mse` and training with the ideal FFT when comparing performance in the ground-truth replay field.
 
