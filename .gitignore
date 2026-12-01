@@ -26,3 +26,8 @@ scenarios.local*.json
 !/sail-far-field/output/my-image2/
 /sail-far-field/output/my-image2/*
 !/sail-far-field/output/my-image2/target.png
+
+/aberration_effects/
+/calibration_runs/
+/examples/
+/targets/formal.png
